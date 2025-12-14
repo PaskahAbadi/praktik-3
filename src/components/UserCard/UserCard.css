@@ -1,0 +1,82 @@
+.user-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.3s ease;
+}
+
+.user-card.inactive {
+  opacity: 0.6;
+  background-color: #f8f9fa;
+}
+
+.user-avatar {
+  position: relative;
+  width: 64px;
+  height: 64px;
+}
+
+.user-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.status-indicator {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 12px;
+  height: 12px;
+  background-color: #28a745;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  margin: 0 0 4px 0;
+  color: #333;
+  font-size: 18px;
+}
+
+.user-email {
+  margin: 0 0 6px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.user-role {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.role-admin {
+  background-color: #3f51b5;
+  color: #fffde7;
+}
+
+.role-user {
+  background-color: #5f6368;
+  color: #ffffff;
+}
+
+.role-moderator {
+  background-color: #e0f56e;
+  color: #385a00;
+}
+
+.user-actions {
+  display: flex;
+  gap: 8px;
+}
